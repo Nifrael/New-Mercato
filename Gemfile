@@ -83,7 +83,7 @@ gem "sass-embedded", "~> 1.108"
 gem "aasm", "~> 6.0"
 
 # Traductions françaises par défaut de Rails (messages de validation, dates, nombres)
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 
 # Traductions françaises des messages de Devise (connexion, mot de passe oublié…)
 gem "devise-i18n", "~> 1.16"
